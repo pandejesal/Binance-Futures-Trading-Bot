@@ -14,7 +14,6 @@ import traceback
 from typing import List, Optional
 
 from bot.config import config, ConfigurationError
-from bot import verify_config
 from bot.client import BinanceClient
 from bot.exceptions import ValidationError, ExchangeConnectionError, ExchangeAPIError
 from bot.logging_config import setup_logging
