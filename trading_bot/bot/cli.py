@@ -22,7 +22,6 @@ from bot.orders import OrderService
 from bot.validators import validate_order_inputs
 from bot.utils import (
     format_price,
-    format_timestamp,
     get_success_symbol,
     get_failure_symbol,
     get_info_symbol
