@@ -1,7 +1,7 @@
 # Binance Futures CLI Trading Bot
 
 ### Development Note
-I am an 18-year-old from India taking a gap year. I am an aspiring Mechanical/Mechatronics Engineering student aiming for top Canadian universities. For this project, I acted as the systems architect. I designed the ideas, the logic, and the hardware constraints. Because I am still learning advanced software coding, I use AI as my coding tutor and compiler to help me write the actual backend syntax to bring my ideas to life. Honesty is my brand.
+I am an 18-year-old from India taking a gap year. I am an aspiring Mechanical/Mechatronics Engineering student aiming for top Canadian universities. For this project, I acted as the systems architect. I designed the ideas, the logic, and the hardware constraints. Because I am still learning advanced software coding, I use AI as my coding tutor and compiler to help me write the actual backend syntax to bring my ideas to life.
 
 ### What It Does
 This is a command-line trading application for placing orders on the Binance Futures Testnet (USDT-M). It executes market, limit, and stop-market orders. The system handles parameter validation, corrects clock drift automatically, and protects API keys through secure log obfuscation. It also includes a local web dashboard to trigger CLI commands and track execution logs visually.
